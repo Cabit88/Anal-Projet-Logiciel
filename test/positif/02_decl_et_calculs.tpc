@@ -1,0 +1,24 @@
+int g1, g2;
+char gc;
+
+int calcul(int a, int b) {
+    int res = 0;
+    int tmp = a + b * 2;
+    char c = 'x';
+
+    if (tmp >= 10 && a != b) {
+        res = tmp - 1;
+    } else {
+        while (res < b) {
+            res = res + 1;
+        }
+    }
+
+    return res;
+}
+
+void main(void) {
+    int x = calcul(3, 4);
+    gc = '\n';
+    return;
+}
